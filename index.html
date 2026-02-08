@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3 Meses Juntos | D y E💕</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background:
+        linear-gradient(rgba(255, 192, 203, 0.35),
+          rgba(255, 105, 180, 0.45)),
+        url("./fondoHK.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: #000000;
+      overflow-x: hidden;
+    }
+
+    /* corazones */
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      color: rgba(255, 100, 150, 0.8);
+      animation: float linear infinite;
+      font-size: 18px;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(-110vh) scale(1.4);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 16px;
+      text-align: center;
+      animation: fadeIn 1.8s ease;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(42px, 8vw, 64px);
+      color: #ff9ecf;
+      margin-bottom: 16px;
+      animation: pulse 3s infinite;
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      font-size: clamp(14px, 4vw, 18px);
+      opacity: 0.9;
+      margin-bottom: 28px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: clamp(20px, 5vw, 40px);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 30px rgba(255, 150, 200, 0.25);
+      line-height: 1.8;
+      font-size: clamp(15px, 4vw, 18px);
+      text-align: left;
+    }
+
+    .card p {
+      margin-bottom: 16px;
+    }
+
+    .signature {
+      margin-top: 30px;
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(26px, 6vw, 36px);
+      color: #000000;
+      text-align: center;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.05);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- corazones -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (12 + Math.random() * 14) + "px";
+      heart.style.animationDuration = (6 + Math.random() * 6) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 12000);
+    }
+
+    setInterval(createHeart, 350);
+  </script>
+
+  <div class="container">
+    <h1>Felices 3 Meses</h1>
+    <div class="subtitle">No es el tiempo, es la persona… y eres tú 💕</div>
+
+    <div class="card">
+      <p>
+        Hoy cumplimos tres meses juntos, y aunque el tiempo parezca corto,
+        para mí ha sido suficiente para entender algo muy importante:
+        contigo todo se siente diferente y realmente es lo que más me gusta.
+      </p>
+
+      <p>
+        Gracias por cada sonrisa que me regalas sin darte cuenta, por cada
+        palabra que me calma, por cada momento en el que simplemente estás.
+        Contigo aprendí que el amor no siempre necesita de grandes promesas,
+        sino pequeños detalles que se quedan en el corazón.
+      </p>
+
+      <p>
+        Me gusta lo que somos, lo que estamos construyendo y lo que sentimos.
+        Tú haces que los días normales se sientan especiales
+        y lo inmensamente feliz que me haces, incluso en silencio. Tenerte a
+        mi lado es el regalo más grande que la vida me ha dado, eres la persona
+        con la quiero compartir cada amanecer, cada risa, cada sueño y cada aventura que nos espera.
+      </p>
+
+      <p>
+        A veces me pregunto que hice para merecer a alguien como tú, pero luego entiendo
+        que lo único que importa es lo que haré de ahora en adelante: <b>Amarte por toda mi vida.</b>
+        Gracias por elegirme,
+        por confiar en mí y por compartir tu tiempo y tu cariño conmigo.
+      </p>
+
+      <center>
+        ❤️Te Amo Mucho Esmeralda❤️
+      </center>
+
+      <div class="signature">
+        Diego y Esmeralda 💘
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
